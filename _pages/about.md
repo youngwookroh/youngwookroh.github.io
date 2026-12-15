@@ -2,7 +2,9 @@
 layout: about
 title: About
 permalink: /
-subtitle: '<span style="color: var(--global-theme-color);">Department of Philosophy | Loyola University Chicago</span>'
+subtitle: >-
+  <span style="color: #5A0722; color: light-dark(#5A0722, #E5A7BA); font-weight: 500;">Department of Philosophy, Loyola University Chicago</span><br>
+  <span style="color: var(--global-theme-color); font-weight: 500;">Lieutenant (O-3), Republic of Korea Navy (Res.)</span>
 
 selected_papers: false
 social: false
