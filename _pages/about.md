@@ -25,8 +25,23 @@ latest_posts:
 
 <style>
   @media (min-width: 768px) {
+    .post {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 30%;
+      grid-template-rows: auto 1fr;
+      column-gap: 1rem;
+    }
+    .post > article {
+      display: contents;
+    }
     .profile.float-right {
-      margin-top: -32px;
+      grid-area: 1 / 2 / 3 / 3;
+      align-self: start;
+      width: 100%;
+      margin: 0.5rem 0 0;
+    }
+    .profile figure {
+      margin-top: 0;
     }
   }
   .profile .more-info {
@@ -36,8 +51,9 @@ latest_posts:
   .portrait-contact {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.4rem 1rem;
+    gap: 0.4rem;
+    font-size: 0.875rem;
+    padding: 0.25rem 0.75rem;
     border: 1px solid currentColor;
     border-radius: 0.35rem;
     color: var(--global-theme-color);
